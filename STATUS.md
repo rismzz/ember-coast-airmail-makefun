@@ -22,6 +22,7 @@
 
 **Kompetisi:** $100 top 50 (1st $20), gratis (entry_fee null), max_per_day 10, tutup 2026-12-21T12:00:00Z (19:00 WIB), blind rounds 2026-12-20T18:00Z lalu 00:00Z/06:00Z/12:00Z. Bukan strict_transcripts (bundle route).
 
-**Bundle + kit check:** menyusul di bawah setelah bundle dibuat.
+**Bundle:** ~/workspace/makefun/entries/best-flight-game-20261220-1200-bundle.tar.gz (180.177 byte, sha256 0688654e2d6640fce3bad428e4bb5f4a31f29a0f4e05441e2ef42737b1e3cc13) — kit segar, --no-discover --session sesi builder 44c45119-0598-42ef-9fcb-9c55e764b33e (membawa sesi koordinator 754b2445 sebagai evidence; --parent-session main chat ditolak kit karena koordinator bukan spawn main chat, jadi pola remedy --prompt-file cron body --prompt-origin scheduled), --system-prompt uploaded, --harness muse-app --provider meta --model muse-spark-1.3 --effort default --mcp none. Bundle melaporkan **0 usage rows** (pola dikenal): agen utama WAJIB re-bundle dengan --muse-usage untuk sesi builder + koordinator sebelum submit, lalu kit check ulang.
+**Kit check (builder, kit segar, commit 522d2bd8a119256382b376cf0c113eb8483a315b):** 16 passed, 1 failed, 7 skipped, 5 at-submission. Satu-satunya FAIL = thinking_priced (0 usage rows, pola dikenal — fix re-bundle --muse-usage oleh agen utama). thinking_reproduces 96,5% (1663/1722), transcripts_run_record PASS, thinking_revised PASS, repo_readme/screenshot_caps/entry_vendor/license PASS.
 
 SIAP SUBMIT — menunggu agen utama
